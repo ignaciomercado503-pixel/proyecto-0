@@ -1,0 +1,44 @@
+    body{
+        font-family: "Roboto",sans-serif;
+        background-color: coral;
+    }
+    h1{
+        text-align: center;
+
+    }
+    p{
+        color: white;
+        font-size: 14px;
+    }
+    div h2{
+        color: brown;
+    }
+    /* ID's y clases */
+    /* ID's son unicos por elementos */
+    /* Las clases son repetibles */
+    #parrafo-especial{
+        font-size: 20px;
+        font-weight: bold;
+        color: blue;
+    }
+    .parrafo{
+        font-size: larger;
+        color: black;
+    }
+    a,img{
+        display: block;
+    }
+    a{
+        margin: 25px,20px;
+        text-decoration: none;
+        color: black;
+
+    }
+    a:hover{
+        color: blue;
+    }
+    img{
+        width: 70%;
+        margin: auto;
+
+    }
